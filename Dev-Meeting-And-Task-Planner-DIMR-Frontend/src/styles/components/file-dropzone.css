@@ -1,0 +1,75 @@
+.file-dropzone {
+  position: relative;
+  cursor: pointer;
+  border: 2px dashed #e2e8f0;
+  background-color: #f8fafc;
+  opacity: 0.5;
+  padding: 2rem;
+  text-align: center;
+  transition: all 0.2s ease;
+}
+
+.file-dropzone:hover {
+  background-color: #ffffff;
+  opacity: 1;
+}
+
+.file-dropzone--active {
+  border-color: #f1f4f8;
+  background-color: rgba(241, 244, 248, 0.12);
+}
+
+.file-dropzone--selected {
+  border-color: var(--app-color-primary-dark);
+  background-color: rgba(241, 244, 248, 0.1);
+  opacity: 1;
+}
+
+.file-dropzone__icon-box {
+  height: 3rem;
+  width: 3rem;
+  background-color: #ffffff;
+  border: 1px solid #e2e8f0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #94a3b8;
+  transition: all 0.2s ease;
+  box-shadow: var(--app-shadow-sm);
+}
+
+.file-dropzone:hover .file-dropzone__icon-box {
+  background-color: var(--app-color-primary-dark);
+  color: #ffffff;
+  border-color: var(--app-color-primary-dark);
+}
+
+.file-dropzone__preview-icon {
+  height: 3rem;
+  width: 3rem;
+  background-color: var(--app-color-primary-dark);
+  color: #ffffff;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  box-shadow: 0 10px 15px -3px rgba(241, 244, 248, 0.3);
+}
+
+.file-dropzone__remove-btn {
+  height: 2rem;
+  width: 2rem;
+  background-color: #ffffff;
+  border: 1px solid #e2e8f0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #94a3b8;
+  transition: all 0.2s ease;
+  flex-shrink: 0;
+}
+
+.file-dropzone__remove-btn:hover {
+  background-color: #0056B3;
+  color: #ffffff;
+  border-color: #0056B3;
+}

@@ -1,0 +1,63 @@
+.app-shell {
+  min-height: 100vh;
+  background-color: var(--app-color-background-alt);
+  font-family: var(--app-font-family-sans);
+}
+
+.app-shell__content {
+  min-width: 0;
+  min-height: 100vh;
+}
+
+.app-shell__main {
+  flex: 1 1 auto;
+  padding: 0.75rem;
+  padding-bottom: 1rem;
+}
+
+@media (max-width: 767.98px) {
+  .app-shell__main {
+    padding: 0.75rem;
+    overflow-y: auto;
+    -webkit-overflow-scrolling: touch;
+    flex: 1;
+  }
+  
+  .app-shell__inner {
+    max-width: 100%;
+    width: 100%;
+  }
+}
+
+@media (min-width: 768px) {
+  .app-shell__main {
+    padding: 1rem;
+  }
+}
+
+.app-shell__inner {
+  max-width: 80rem;
+  margin: 0 auto;
+}
+
+@media (min-width: 768px) {
+  .app-shell__main {
+    padding: 1rem;
+  }
+}
+
+@media (min-width: 992px) {
+  .app-shell__content--collapsed {
+    margin-left: 5rem;
+  }
+
+  .app-shell__content--expanded {
+    margin-left: 16rem;
+  }
+}
+
+@media (max-width: 991.98px) {
+  .app-shell__content {
+    margin-left: 0 !important;
+  }
+}

@@ -1,0 +1,11 @@
+/* Custom styles for the Meeting application */
+input[type="date"]::-webkit-calendar-picker-indicator,
+input[type="time"]::-webkit-calendar-picker-indicator {
+    filter: invert(0.4);
+    cursor: pointer;
+}
+
+.App {
+    min-height: 100vh;
+    background-color: #F1F4F8; /* slate-100 */
+}

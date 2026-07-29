@@ -1,0 +1,8 @@
+.app-card {
+  background-color: #fff;
+  border: 1px solid var(--gov-border);
+  border-radius: var(--app-radius-md);
+  box-shadow: var(--app-shadow-sm);
+  overflow: hidden;
+  transition: all 0.2s ease;
+}

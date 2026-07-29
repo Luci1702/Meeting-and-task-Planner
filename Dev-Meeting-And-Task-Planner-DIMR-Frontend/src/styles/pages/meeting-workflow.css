@@ -1,0 +1,195 @@
+.meeting-workflow {
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+  padding-bottom: 2rem;
+}
+
+.meeting-workflow__header {
+  display: flex;
+  flex-direction: column;
+  gap: 1.25rem;
+  padding: 1.5rem;
+  background: white;
+  border: 1px solid #e2e8f0;
+  border-radius: 1rem;
+}
+
+@media (max-width: 767.98px) {
+  .meeting-workflow__header {
+    align-items: center;
+    text-align: center;
+    padding: 1.25rem;
+  }
+}
+
+.meeting-workflow__heading {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+}
+
+@media (max-width: 767.98px) {
+  .meeting-workflow__heading {
+    flex-direction: column;
+    gap: 0.75rem;
+  }
+}
+
+.meeting-workflow__back {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 2.5rem;
+  height: 2.5rem;
+  background: #f8fafc;
+  border: 1px solid #e2e8f0;
+  border-radius: 0.75rem;
+  color: #64748b;
+  transition: all 0.2s ease;
+}
+
+.meeting-workflow__back:hover {
+  background: white;
+  border-color: var(--app-color-primary);
+  color: var(--app-color-primary);
+}
+
+.meeting-workflow__title {
+  font-size: 1.25rem;
+  font-weight: 800;
+  color: #0f172a;
+  margin: 0;
+  letter-spacing: -0.02em;
+}
+
+.meeting-workflow__subtitle {
+  font-size: 0.8125rem;
+  font-weight: 500;
+  color: #64748b;
+  margin: 0.25rem 0 0;
+}
+
+.meeting-workflow__exit {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  height: 2.25rem !important;
+  font-size: 0.75rem !important;
+}
+
+@media (max-width: 767.98px) {
+  .meeting-workflow__exit {
+    width: 100%;
+    justify-content: center;
+    max-width: 200px;
+  }
+}
+
+.meeting-workflow__steps {
+  display: flex;
+  flex-direction: row;
+  align-items: flex-start;
+  gap: 1rem;
+  padding: 0 0.5rem;
+}
+
+@media (max-width: 767.98px) {
+  .meeting-workflow__steps {
+    flex-direction: column;
+    align-items: center;
+    gap: 0.5rem;
+    width: 100%;
+  }
+}
+
+.meeting-workflow__step {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  padding: 0.75rem 1rem;
+  border-radius: 0.75rem;
+  background: white;
+  border: 1px solid #e2e8f0;
+  flex: 1;
+  transition: all 0.2s ease;
+}
+
+@media (max-width: 767.98px) {
+  .meeting-workflow__step {
+    width: 100%;
+    max-width: 280px;
+    padding: 0.625rem 1rem;
+  }
+}
+
+.meeting-workflow__step--active {
+  border-color: var(--app-color-primary);
+  background: #f0f7ff;
+  box-shadow: 0 4px 6px -1px rgba(37, 99, 235, 0.1);
+}
+
+.meeting-workflow__step--active .meeting-workflow__step-circle {
+  background: var(--app-color-primary);
+  color: white;
+  border-color: var(--app-color-primary);
+}
+
+.meeting-workflow__step--active .meeting-workflow__step-label {
+  color: var(--app-color-primary);
+  font-weight: 700;
+}
+
+.meeting-workflow__step--complete {
+  border-color: #22c55e;
+}
+
+.meeting-workflow__step--complete .meeting-workflow__step-circle {
+  background: #f0fdf4;
+  color: #22c55e;
+  border-color: #22c55e;
+}
+
+.meeting-workflow__step-circle {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 2rem;
+  height: 2rem;
+  background: #f8fafc;
+  border: 1px solid #e2e8f0;
+  border-radius: 9999px;
+  color: #94a3b8;
+  flex-shrink: 0;
+}
+
+.meeting-workflow__step-label {
+  font-size: 0.75rem;
+  font-weight: 600;
+  color: #64748b;
+  margin: 0;
+  text-transform: uppercase;
+  letter-spacing: 0.025em;
+}
+
+.meeting-workflow__body {
+  padding: 0 !important;
+  overflow: hidden;
+}
+
+@media (max-width: 767.98px) {
+  .meeting-workflow__body {
+    width: 100%;
+    max-width: 320px;
+    margin-left: auto;
+    margin-right: auto;
+  }
+}
+
+@media (min-width: 768px) {
+  .meeting-workflow__header {
+    flex-direction: row;
+    align-items: center;
+    justify-content: space-between;
+  }
+}
